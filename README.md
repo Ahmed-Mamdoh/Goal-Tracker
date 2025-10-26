@@ -20,3 +20,7 @@ It’s part of my learning journey to strengthen my understanding of integrating
 - TypeScript  
 - HTML / CSS  
 - Vite (development environment)
+
+---
+
+## [Demo](https://goal-tracker-jet.vercel.app/)
